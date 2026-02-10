@@ -1,0 +1,13 @@
+# data.yaml dosyası
+path: dataset # Dataset kök dizini (veya tam yol: C:/Users/Sen/IKA_Otonom/datasets)
+train: images/train  # Eğitim resimlerinin yolu
+val: images/val      # Doğrulama resimlerinin yolu
+
+# Sınıf Sayısı (Yarışma kurallarına göre kaç nesne varsa)
+nc: 3
+
+# Sınıf İsimleri (Sırası çok önemlidir!)
+names:
+  0: koni
+  1: hedef
+  2: levha
